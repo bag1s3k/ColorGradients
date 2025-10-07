@@ -1,0 +1,301 @@
+/* ------------------------------------ PC-CLASSIC ---------------------*/
+/* ------------------------------------ PC-CLASSIC ---------------------*/
+/* ------------------------------------ PC-CLASSIC ---------------------*/
+
+@media only screen and (max-width: 1921px) {
+
+    /* -------------------------------------------- LIŠTA -------------------------*/
+    .sidebar {
+        height: 100px
+    }
+
+    .sidebar h2 {
+        font-size: 25pt;
+        margin: 32px;
+    }
+
+    .navigace {
+        margin-top: -68px;
+    }
+
+    /* -------------------------------------------------- IMAGE-MAIN --------------------------------- */
+
+    .image-main h2 {
+        font-size: 45pt;
+    }
+
+    .image-main p {
+        font-size: 20pt;
+    }
+
+    .image-main {
+        top: 100px
+    }
+
+    /* --------------------------------- GRADIENTY ----------------------------*/
+
+    .slide2 h1 {
+        font-size: 80pt;
+    }
+
+    .slide2 h2 {
+        font-size: 40pt;
+    }
+
+    .slide2 h2:after {
+        width: 40px;
+    }
+
+    .colors-gradients a {
+        font-size: 18pt;
+    }
+
+    .fotky img {
+        height: 200px;
+        margin-top: -30px;
+        margin-left: 15px;
+        margin-right: 15px;
+        border-radius: 90px 0;
+    }
+
+    .fotky a {
+        font-size: 28pt;
+        margin-left: 15px;
+    }
+
+    .fotky h1 {
+        font-size: 15pt;
+        margin-left: 15px;
+    }
+
+    .fotky p {
+        font-size: 15pt;
+        margin-left: 15px;
+    }
+
+    .kopirovatBtn {
+        font-size: 8pt;
+        padding: 5px 10px;
+        transform: translateY(-3px);
+    }
+
+    .he {
+        margin-left: 15px;
+    }
+}
+
+@media only screen and (max-width: 1810px) {
+    .about {
+        display: none;
+    }
+    
+    .resources  {
+        margin-bottom: 100px;
+    }
+}
+
+/* ------------------------------------------------------- TABLET -------------------------------------------------------*/
+/* ------------------------------------------------------- TABLET -------------------------------------------------------*/
+/* ------------------------------------------------------- TABLET -------------------------------------------------------*/
+
+@media only screen and (max-width: 1025px) {
+
+    .inline-paticka {
+        display: inline;
+    }
+
+    .about {
+        display: none;
+    }
+
+    .text-paticka {
+        margin: 20px 0 0 0;
+        float: left;
+    }
+
+    .colors-gradients a:hover {
+        font-weight: normal;
+    }
+
+    .colors-gradients:hover > :not(:hover) {
+        opacity: 1;
+    }
+
+    .fotky:hover {
+        box-shadow: none;
+    }
+
+    .kopirovatBtn:hover {
+        box-shadow: none;
+    }
+
+}
+
+
+@media only screen and (max-width: 910px) {
+
+    .colors-gradients a {
+        font-size: 17pt;
+        margin: 0 10px;
+    }
+
+    .navigace a {
+        display: none;
+    }
+
+}
+
+/*--------------------------------- TELEFON ----------------------------------*/
+/*--------------------------------- TELEFON ----------------------------------*/
+/*--------------------------------- TELEFON ----------------------------------*/
+
+@media only screen and (max-width: 750px) {
+
+    h2 {
+        font-size: 20pt
+    }
+
+    /* --------------------------- LIŠTA ---------------------------------- */
+
+    .navigace {
+        display: none;
+    }
+
+    .sidebar h2 {
+        margin: 20px
+    }
+
+    .sidebar {
+        height: auto;
+    }
+
+    /* --------------------------------------------- HLAVIČKA --------------------------------------- */
+
+    .image-main h2 {
+        padding: 40px 0 0px 0;
+        font-weight: 900;
+        font-size: 30pt;
+        margin: 0 15px;
+    }
+
+    .image-main spam {
+        display: none;
+    }
+
+    .image-main p {
+        padding: 30px;
+        font-weight: 100;
+        color: #ECECEC;
+        font-family: calibry;
+        font-size: 20pt;
+    }
+
+    .image-main {
+        top: 80px
+    }
+
+    /* -------------------------------------- GRADIENTY-NADPISY, ODKAZY ----------------------------------------------- */
+
+    .slide2 h1 {
+        font-size: 35pt;
+        margin-top: 120px;
+    }
+
+    .colors-gradients a {
+        margin: 0px 10px 20px 10px;
+        font-size: 15pt;
+    }
+
+    .slide2 h2 {
+        margin: 80px 0 0px 0px;
+        display: inline-block;
+        font-size: 35pt;
+        text-align: center;
+
+    }
+
+    .slide2 h2:after {
+        content: "";
+        width: 20px;
+        display: block;
+        margin: 0 auto;
+
+    }
+
+    .slide2 .gradient-pink {
+        margin: auto;
+        display: table;
+        margin-top: 20px;
+        margin-bottom: 20px
+    }
+
+    .slide2 .gradient-pink:after {
+        border-bottom: solid 3px #E0698B;
+    }
+
+    .slide2 .gradient-blue:after {
+        border-bottom: solid 3px #2597B3;
+    }
+
+    .slide2 .gradient-orange:after {
+        border-bottom: solid 3px rgb(255, 117, 99);
+    }
+
+    .slide2 .gradient-wine:after {
+        border-bottom: solid 3px #760662;
+    }
+
+    .slide2 .gradient-grey:after {
+        border-bottom: solid 3px #707C88;
+    }
+
+    .slide2 .gradient-green:after {
+        border-bottom: solid 3px #67B63A;
+    }
+
+    .slide2 .gradient-blue,
+    .slide2 .gradient-orange,
+    .slide2 .gradient-wine,
+    .slide2 .gradient-grey,
+    .slide2 .gradient-green {
+        display: block;
+    }
+
+    .colors-gradients-all {
+        margin: auto;
+        display: table;
+        transform: translateY(-90px);
+    }
+
+    /* -------------------------------------------------- GRADIENTY - SAMOTNÝ ---------------------------------------------- */
+
+    .fotky h1 {
+        font-size: 12pt;
+        margin-top: 0;
+    }
+
+    .fotky {
+        width: 350px;
+        margin: 0 auto;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .slide2-gradients {
+        display: flex;
+        flex-wrap: none;
+        grid-gap: 50px 100px;
+        margin: 0;
+    }
+
+    /* --------------------------------------------------- PATIČKA --------------------------------------------------- */
+
+    .about {
+        display: none;
+    }
+
+    .resources {
+        margin-bottom: 0px;
+    }
+
+}

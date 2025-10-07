@@ -1,0 +1,358 @@
+﻿*   {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: consolas, sans-serif;
+    color: #3b4754;
+}
+
+h1  {
+    font-size: 100pt;
+    text-align: center;
+}
+
+h2  {
+    font-size: 60pt;
+}
+
+/* ------------------------------- LIŠTA ----------------------------- */
+
+.sidebar {
+    position: fixed;
+    background: white;;
+    width: 100%;
+    z-index: 999;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    height: auto;
+}
+
+.sidebar h2 {
+    font-size: 30pt;
+    margin: 40px;
+    font-weight: 900;
+    display: inline-block;
+    color: #3b4754;
+}
+
+.navigace    {
+    justify-content: flex-end;
+    display: flex;
+    margin-top: -75px;
+    margin-right: 50px;
+}
+
+.navigace a  {
+    font-size: 20pt;
+    margin: 0 30px 0 40px;
+    transition: 0.3s;
+    text-decoration: none;
+    color: #3b4754;
+}
+
+/* --------------------------- HLAVIČKA ------------------------- */
+
+.only-pozice-top0   {
+    position: absolute;
+    top: 0;
+}
+
+.only-kam-posice    {
+    position: absolute;
+    top: 700px;
+}
+
+.image-main     {
+    background: url("images/original/particle_background.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 125px;
+}
+    
+.image-main h2  {
+    padding: 200px 0 0px 0 ;
+    font-weight: 900;
+    margin: 0 20px;
+}
+
+.href   {
+    padding: 50px 0 20px 0;
+    margin: 0px auto;
+}
+
+.href a {
+    font-size: 20pt;
+    border: solid 3px #fff;
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    border-radius: 20px;
+    margin: 0 10px 0 10px;
+    transition: 0.3s;
+}
+
+.image-main p   {
+    padding: 50px;
+    font-weight: 100;
+    color: #ECECEC;
+    font-family: calibry;
+    font-size: 30pt;
+    padding-bottom: 120px
+}
+
+/* ----------------------------------- SLIDE2, GRADIENTY ------------------ */
+
+.slide2 h1  {
+    margin: 200px 0 0px 0;
+}
+
+.colors-gradients   {
+    text-align: center;
+    margin: 20px 0 0 0;
+}
+
+.colors-gradients a {
+    font-size: 22pt;
+    margin: 0 25px 0 25px;
+    text-decoration: none;
+    color: #3b4754;
+    transition: 0.2s;
+}
+
+.colors-gradients a:hover {
+    font-weight: 900;
+}
+
+.colors-gradients:hover > :not(:hover)  {
+    opacity: 0.4;
+}
+
+.slide2 .gradient-pink  {
+    margin-top: 0;
+}
+
+.slide2-gradients   {
+    margin: 0 30px 0 100px;
+}
+
+.slide2-gradients   {
+    display: flex;
+    flex-wrap: wrap;
+    grid-gap: 150px 100px;
+    justify-content: center;
+}
+
+.fotky   {
+    border-radius: 100px 0 100px 0;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    transition: 0.3s;
+}
+
+.fotky:hover    {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.fotky img  {
+    display: block;
+    margin: 0 auto;
+    margin-right: 20px;
+    margin-left: 20px;
+    border-radius: 100px 0;
+    margin-bottom: 10px;
+    height: 300px;
+    margin-top: -30px;
+}
+
+.fotky a    {
+    font-size: 30pt;
+    text-decoration: none;
+    font-weight: 900;
+    margin: 30px 0 0 30px;
+    color: #464646;
+}
+
+.fotky h1   {
+    font-weight: 700;
+    color: #c3c3c3;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 20pt;
+    margin: 20px 0 0 30px;
+    text-align: left;
+}
+
+.fotky p    {
+    font-size: 18pt;
+    font-weight: 700;
+    margin: 10px 0 0 30px;
+    display: inline;
+}
+
+.kopirovatBtn {
+    padding: 8px 15px;
+    text-align: center;
+    background-color: #464646;
+    border: none;
+    cursor: pointer;
+    border-radius: 9px;
+    color: white;
+    font-size: 10pt;
+    margin: 5px 0 30px 10px;
+    transition: 0.3s;
+}
+
+.kopirovatBtn:hover   {
+    box-shadow: 5px 5px 5px grey;
+}
+
+.kopirovatBtn:active   {
+    box-shadow: inset 5px 5px 5px #2e2e2e;
+}
+
+#text31 {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.he  {
+    margin-left: 30px;
+}
+
+.colors-gradients-all   {
+    display: inline;
+    margin-left: 50px;
+}
+
+.slide2 h2  {
+    margin: 150px 0 50px 100px;
+    display: inline-block;
+}
+
+.slide2 h2:after    {
+    content: "";
+    width: 50px;
+    display: block;
+}
+
+.slide2 .gradient-pink:after  {
+    border-bottom: solid 5px #E0698B;
+}
+
+.slide2 .gradient-blue:after  {
+    border-bottom: solid 5px #2597B3;
+}
+
+.slide2 .gradient-orange:after  {
+    border-bottom: solid 5px rgb(255,117,99);
+}
+
+.slide2 .gradient-wine:after  {
+    border-bottom: solid 5px #760662;
+}
+
+.slide2 .gradient-grey:after  {
+    border-bottom: solid 5px #707C88;
+}
+
+.slide2 .gradient-green:after  {
+    border-bottom: solid 5px #67B63A;
+}
+
+/* --------------------------------------- PATIČKA ----------------------------------------- */
+
+footer  {
+    background: #eeeeee;
+    margin-top: 100px;
+    color: #3F3844;
+}
+
+.footer-centre   {
+    margin: auto;
+    display: table;
+}
+
+footer h3  {
+    font-weight: 700;
+    color: #c3c3c3;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 20pt;
+}
+
+footer h2  {
+    font-size: 50pt;
+    color: #3F3844;
+}
+
+.margin-creator {
+    padding-top: 100px;
+}
+
+footer a    {
+    text-decoration: none;
+    color: #3F3844;
+    font-size: 20pt;
+    font-weight: 700;
+    transition: 0.5s;
+    margin: 5px 0 5px 0;
+    display: block;
+}
+
+footer p    {
+    margin: 5px 0 5px 0;
+}
+
+footer a:hover  {
+    transform: translateX(5px);
+    color: grey;
+}
+
+footer h3   {
+    margin: 50px 0 10px 0;;
+}
+
+.footer-podminky    {
+    font-size: 15pt;
+    font-weight: 700;
+}
+
+.icony  {
+    margin-top: 50px;
+}
+
+.icony svg   {
+    margin: 0 20px 0 0px;
+    transition: 0.3s;
+}
+
+.icony svg:hover    {
+    box-shadow: 5px 5px 5px grey;
+    border-radius: 15px;
+}
+
+.text-paticka   {
+    float: right;
+    display: inline-block;
+    margin: 100px 0 0 100px
+}
+
+.inline-paticka {
+    display: inline-block
+}
+
+.text-paticka div   {
+    font-weight: 600;
+    font-size: 18pt;
+}
+.about  {
+    margin-bottom: 70px
+}
+
+.policy {
+    padding-bottom: 100px;
+}
+
+
+
